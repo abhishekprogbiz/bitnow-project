@@ -1,0 +1,95 @@
+:root {
+  // themes color
+  --color-primary: #141414;
+  --color-secondary: #1f1f25;
+  --color-body: #74787c;
+
+  // title color
+  --color-heading-1: #fff;
+  --color-white: #fff;
+
+  // notify Colors
+  --color-success: #3eb75e;
+  --color-danger: #ff0003;
+  --color-warning: #ff8f3c;
+  --color-info: #1ba2db;
+
+  //Social icon colors
+  --color-facebook: #3b5997;
+  --color-twitter: #1ba1f2;
+  --color-youtube: #ed4141;
+  --color-linkedin: #0077b5;
+  --color-pinterest: #e60022;
+  --color-instagram: #c231a1;
+  --color-vimeo: #00adef;
+  --color-twitch: #6441a3;
+  --color-discord: #7289da;
+
+  //transition easing
+  --transition: 0.3s;
+
+
+  //Fonts Size
+  --font-size-b1: 16px;
+
+  --font-size-b2: 16px;
+  --font-size-b3: 12px;
+  --font-size-b4: 10px;
+
+  //Line Height
+  --line-height-b1: 26px;
+  --line-height-b2: 24px;
+  --line-height-b3: 1.7;
+  --h1: 60px;
+  --h2: 48px;
+  --h3: 30px;
+  --h4: 26px;
+  --h5: 24px;
+  --h6: 18px;
+}
+
+// Font styles //
+$font-family-primary: var(--font-monomaniac), sans-serif;
+$font-family-secondary: var(--font-poppins), sans-serif;
+$font-family-sans: var(--font-opensans), sans-serif;
+$font-family-roboto: var(--font-roboto), sans-serif;
+
+// Font weights //
+$font-weight-bold: 700;
+$font-weight-semi-bold: 600;
+$font-weight-medium: 500;
+$font-weight-regular: 400;
+$font-weight-light: 300;
+
+// Colors //
+$color-primary: #141414;
+$color-secondary: #1f1f25;
+$color-dark: #000;
+
+// body color
+$color-body: #74787c;
+$color-white: #fff;
+
+
+
+
+//transition easing
+$transition: 0.3s;
+
+// Heading Font
+$h1: 60px;
+$h2: 48px;
+$h3: 30px;
+$h4: 26px;
+$h5: 24px;
+$h6: 18px;
+
+$raduis-12: 12px;
+$raduis-14: 14px;
+$raduis-16: 16px;
+$raduis-18: 18px;
+$raduis-20: 20px;
+$raduis-22: 22px;
+$raduis-24: 24px;
+$raduis-26: 26px;
+$raduis-28: 28px;

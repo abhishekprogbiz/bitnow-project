@@ -1,0 +1,15 @@
+@use "../../helpers/mixins" as *;
+@use "../../helpers/variables" as *;
+
+.testimonial-section{
+    .testimonial-container{
+        .client-carousel{
+            .client-carousel-slide{
+                display: flex;
+                .testimonial-slide{
+                    margin-right: 36px;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,76 @@
+@use "../../helpers/mixins" as *;
+@use "../../helpers/variables" as *;
+
+.faq-section {
+    .faq-wrapper {
+        background: rgba(228, 228, 228, 0.18);
+        border-radius: 16px;
+        padding: 40px;
+
+        @include breakpoint-less(md) {
+            padding: 25px;
+        }
+
+        @include breakpoint-less(sm) {
+            padding: 20px;
+        }
+    }
+
+    .faq-accordion-wrapper {
+        border-radius: 15px;
+        padding: 10px 25px;
+        background: rgba(94, 118, 127, 1);
+        margin-top: 30px;
+        position: relative;
+
+        .faq-accordion {
+            .faq-accordion-item {
+                border-bottom: 1px solid #000;
+                padding: 20px 0;
+                cursor: pointer;
+                transition: padding-bottom 0.4s ease-in-out;
+
+                &:last-of-type {
+                    border-bottom: 0;
+                }
+
+                &.open {
+                    padding-bottom: 20px;
+
+                    .faq-accordion-body {
+                        max-height: 500px;
+                        padding-top: 10px;
+                    }
+                }
+
+                .faq-accordion-header {
+                    margin-bottom: 0;
+                    color: #000;
+
+                    .faq-accordion-icon {
+                        padding-right: 20px;
+                    }
+                }
+            }
+
+            .faq-accordion-body {
+                max-height: 0;
+                overflow: hidden;
+                padding-top: 0;
+                padding-bottom: 0;
+                margin: 0;
+                transition: max-height 0.4s ease-in-out, padding-top 0.4s ease-in-out;
+
+                p {
+                    color: #000;
+                    margin-bottom: 0;
+
+                    @include breakpoint-less(sm) {
+                        font-size: 13px;
+                        line-height: normal;
+                    }
+                }
+            }
+        }
+    }
+}

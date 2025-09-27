@@ -1,0 +1,28 @@
+@use "../../helpers/mixins" as *;
+@use "../../helpers/variables" as *;
+
+.platform-section{
+    .cyrpto-platform-container{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 45px;
+
+        @include breakpoint-less(sm){
+            gap: 30px;
+        }
+
+        .cryptocard{
+            width: calc(33.33% - (90px / 3));
+            position: relative;
+
+            @include breakpoint-less(md){
+                width: calc(50% - (45px / 2));
+            }
+            @include breakpoint-less(sm){
+                width: 100%;
+            }
+        }
+    }
+}

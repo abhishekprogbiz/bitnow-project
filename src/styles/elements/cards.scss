@@ -1,0 +1,152 @@
+@use "../helpers/mixins" as *;
+@use "../helpers/variables" as *;
+
+.cryptocard {
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+    max-height: 500px;
+    position: relative;
+
+    @include breakpoint-less(sm) {
+        max-height: 300px;
+    }
+
+    h3 {
+        font-family: $font-family-sans;
+        font-weight: 700;
+        margin-bottom: 0;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 24px;
+        color: white;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+        transform: translateY(100%);
+        transition: transform 0.35s ease-out;
+
+        @include breakpoint-less(sm) {
+            transform: translateY(0);
+        }
+    }
+
+
+    .description {
+        opacity: 0;
+        transition: opacity 0.35s ease-out;
+        font-weight: 600;
+
+        @include breakpoint-less(sm) {
+            opacity: 1;
+        }
+    }
+
+    &:hover {
+        .overlay {
+            transform: translateY(0);
+        }
+
+        .description {
+            opacity: 1;
+        }
+    }
+}
+
+$card-bg: rgba(31, 84, 100, 0.3);
+$primary-text-color: #E0E6E9;
+$secondary-text-color: #a7b4b9;
+$decorator-color: #B0924A;
+
+.testimonial-card {
+    background-color: $card-bg;
+    color: $primary-text-color;
+    border: none;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    width: 350px;
+
+    @include breakpoint-less(sm) {
+        max-width: 300px;
+    }
+
+    p,
+    h6,
+    span {
+        font-family: $font-family-sans;
+        margin-bottom: 0;
+    }
+
+    span {
+        font-size: 13px;
+    }
+
+    .testimonial-card-body {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        padding: 25px;
+
+        .profile {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            align-items: center;
+            margin-bottom: 0px;
+
+            .image {
+                object-fit: cover;
+                width: 100%;
+                height: 100%;
+                max-width: 140px;
+                max-height: 140px;
+                margin-bottom: 10px;
+
+                @include breakpoint-less(md) {
+                    max-width: 100px;
+                    max-height: 100px;
+                }
+            }
+
+
+            span {
+                line-height: 15px;
+            }
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .quote,
+            h6 {
+                text-align: start;
+            }
+        }
+
+    }
+
+    .icon {
+        bottom: 0 !important;
+        left: 0 !important;
+        max-width: 40px;
+        max-height: 40px;
+        top: unset !important;
+    }
+}

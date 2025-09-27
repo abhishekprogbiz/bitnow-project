@@ -1,0 +1,48 @@
+@use "../helpers/mixins" as *;
+@use "../helpers/variables" as *;
+
+
+.bg-globe-left {
+    position: relative;
+
+    .globe-left {
+        width: 100%;
+        max-width: 55%;
+        height: auto;
+        max-height: 62%;
+        top: 4% !important;
+
+        @include breakpoint-less(md) {
+            max-width: 70%;
+            max-height: 50%;
+        }
+
+        @include breakpoint-less(md) {
+            max-height: 40%;
+        }
+    }
+}
+
+.bg-globe-right {
+    position: relative;
+
+    .globe-right {
+        width: 100%;
+        max-width: 55%;
+        height: auto;
+        max-height: 70%;
+        top: 15% !important;
+        right: 0 !important;
+        left: unset !important;
+
+        @include breakpoint-less(md) {
+            max-width: 70%;
+            max-height: 50%;
+        }
+
+        @include breakpoint-less(md) {
+            max-height: 40%;
+        }
+
+    }
+}

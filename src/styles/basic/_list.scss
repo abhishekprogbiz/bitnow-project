@@ -1,0 +1,24 @@
+@use "../helpers/mixins" as *;
+@use "../helpers/variables" as *;
+
+
+
+ul {
+	margin: 0;
+	list-style: none;
+
+	li {
+		font-size: var(--font-size-b1);
+        line-height: var(--line-height-b1);
+		font-family: $font-family-roboto;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        color: var(--color-body);
+		a {
+			text-decoration: none;
+		}
+		&:hover {
+			color: var(--color-primary);
+		}
+	}
+}

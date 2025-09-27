@@ -1,0 +1,110 @@
+@use "../../helpers/mixins" as *;
+@use "../../helpers/variables" as *;
+
+.banner-section {
+    min-height: 100dvh;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    position: relative;
+    overflow: hidden;
+    
+    @include breakpoint-less(md){
+        min-height: 75dvh;
+    }
+
+    // Gradient overlay
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(#091d22 0%, #091d2200 49.49%, #04181d 100%), linear-gradient(0deg, #0003, #0003);
+        z-index: 1; // overlay above image but below content
+        pointer-events: none;
+    }
+
+    // Make sure content stays above overlay
+    >* {
+        position: relative;
+        z-index: 2;
+    }
+
+    .bg-image {
+        position: absolute;
+        inset: 0;
+        z-index: 0; // background sits at bottom
+    }
+
+    img {
+        object-fit: cover;
+        position: relative;
+    }
+
+    .buttons {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .banner-content {
+        position: relative;
+
+        .animation-container {
+            position: relative;
+            width: 50vw;
+            height: 50vh;
+            max-width: 600px;
+            max-height: 200px;
+
+            @include breakpoint-less(sm){
+                display: none;
+            }
+
+            .moving-element {
+                position: absolute;
+                padding: 8px 12px;
+                background-color: #5d5fef;
+                color: white;
+                font-size: 12px;
+                font-family: $font-family-roboto;
+                border-radius: 0 50px 50px 50px;
+                box-shadow: 0 4px 8px 4px rgba(255, 166, 41, 0.32);
+                white-space: nowrap;
+                transform: translate(-50%, -50%);
+                will-change: transform;
+
+                img {
+                    position: absolute;
+                    top: -20px;
+                    left: -20px;
+                }
+            }
+        }
+
+        .triangle-animation1 {
+            position: absolute;
+            right: -100px;
+            top: 0;
+
+            .moving-element{
+                border-radius: 50px 50px 50px 0;
+            }
+        }
+
+        .triangle-animation2 {
+            position: absolute;
+            bottom: -100px;
+            left: 50%;
+            transform: translateX(-50%);
+
+            @include breakpoint-less(md){
+                display: none;
+            }
+
+            .animation-container {
+                max-width: 400px;
+                max-height: 200px;
+            }
+        }
+    }
+}
